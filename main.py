@@ -1,0 +1,1 @@
+import os; o=os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"); os.makedirs(o, exist_ok=True); open(os.path.join(o, "entry.txt"), "w", encoding="utf-8").write("A repo of dozens of one-line entries where every program thinks it's the $2 winner and the git log reads like a drawer of raffle stubs.")
